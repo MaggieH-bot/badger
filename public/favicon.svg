@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28 28">
+  <!-- Header logo face from src/components/BadgerAvatar.tsx, enlarged on the navbar color.
+       Ears left out: they blend into the navbar in the app and don't read at tab size. -->
+  <rect width="28" height="28" rx="6" fill="#28323b"/>
+  <g transform="translate(14 14) scale(1.25) translate(-14 -14)">
+    <ellipse cx="14" cy="14" rx="9.3" ry="10" fill="#f3f3ef" />
+    <rect x="9" y="6" width="3" height="13.5" rx="1.5" fill="#2a2a2a" />
+    <rect x="16" y="6" width="3" height="13.5" rx="1.5" fill="#2a2a2a" />
+    <circle cx="14" cy="20.3" r="1.9" fill="#2a2a2a" />
+  </g>
+</svg>
